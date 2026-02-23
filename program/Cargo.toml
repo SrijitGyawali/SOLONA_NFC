@@ -1,0 +1,23 @@
+[package]
+name = "nfc-smart-vault"
+version = "0.1.0"
+description = "NFC Smart Vault - Solana-Powered NFC Smart Account Infrastructure"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "nfc_smart_vault"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.30.1"
+anchor-spl = "0.30.1"
+solana-program = "~1.18"
+sha3 = "0.10"
+libsecp256k1 = { version = "0.8", features = ["recovery"] }
